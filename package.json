@@ -1,0 +1,12 @@
+{
+  "name": "phono",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Phono 英语音标学习",
+  "scripts": {
+    "test": "node scripts/check.mjs",
+    "credits": "node scripts/credits.mjs",
+    "offline": "npm test && node scripts/offline.mjs"
+  },
+  "engines": { "node": ">=22" }
+}

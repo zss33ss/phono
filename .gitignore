@@ -1,0 +1,12 @@
+# Local builds and editor files
+/build/
+/node_modules/
+.openai/
+.env
+.env.*
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
+*.tmp
